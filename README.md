@@ -1,15 +1,31 @@
-### Hi there, I'm Ahasiya D 👋
+# Hi, I'm Ahasiyad 👋
 
-- 🎓 IT Student from Tamil Nadu, India
-- 🌱 Currently learning - DSA, Java & Web Development
-- 🚀 My Dream: To become a Full Stack Developer!
-- 💻 Building my CODE-VAULT - documenting my journey
-- ✨ Motto: Learning one commit at a time!
+> Aspiring Full Stack Developer | Coder | Learner
 
-### 🛠️ Tech I'm exploring:
-`Java` `DSA` `HTML` `CSS` `JavaScript`
+Welcome to my GitHub profile!
 
-### 📫 Connect with me:
-- GitHub: @ahasiyad7-ship-it
+---
 
-> Dream big, code hard! ✨
+### 👨‍💻 About Me
+- 🌱 I'm currently learning Web Development (HTML, CSS, JS)
+- 💻 Passionate about DSA & Problem Solving
+- 🎯 Goal: To become a skilled Full Stack Developer
+
+### 🛠️ Skills
+`HTML` `CSS` `C++` `Java` `Git` `GitHub` `VS Code`
+
+### 📂 My Projects
+#### 1. Event Collaboration Page
+My first web development project - Built with HTML featuring event details, photo gallery, and promotional sections.
+
+#### 2. EMC Project
+Event Management webpage - Clean HTML layout for showcasing events and collaborations.
+
+### 📈 Leetcode Journey
+Solving DSA problems in C++ - Check my Leetcode-solutions repo!
+
+### 📫 Let's Connect
+- GitHub: @ahasiyad7
+
+---
+⭐ From [ahasiyad7](https://github.com/ahasiyad7)
