@@ -19,8 +19,8 @@ Welcome to my GitHub profile!
 My first web development project - Built with HTML featuring event details, photo gallery, and promotional sections.
 
 #### 2. EMC Project
-Event Management webpage - Clean HTML layout for showcasing events and collaborations.
-
+EMC Event Landing Page – Clean and responsive event webpage showcasing 
+collaboration details, course structure & registration form using HTML5.
 ### 📈 Leetcode Journey
 Solving DSA problems in C++ - Check my Leetcode-solutions repo!
 
