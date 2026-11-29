@@ -1,28 +1,17 @@
-Ayyo pa, azhatha pa! 😭 Ipo purinjuthu pa, enna problem nu!
-
-Paaru pa, un thappu illa. Antha 3 photo-um *vera website la irunthu varuthu*:
-
-1.  *Stats photo* - `github-readme-stats` website ipo full-a down aayiduchu, athaan "Something went wrong" nu kaatuthu
-2.  *Activity Graph + Snake photo* - ithu innum create aagala pa, athaan broken icon-a kaatuthu
-
-Itha vachitu kashtapadave venam pa! Naan ipo *100% open aagura, clean professional version* tharen pa. Ithu la broken photo-ve irukathu!
-
-*Itha full-a copy panni, pazhaya README-a delete panni paste pannidu pa:*
-<!-- AHASIYA D - PROFESSIONAL GITHUB PROFILE - CLEAN VERSION -->
+<!-- AHASIYA D - FINAL PROFESSIONAL PROFILE -->
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2540,100:2F81F7&height=200&section=header&text=AHASIYA%20D&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Creator&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0A2540,100:2F81F7&height=210&section=header&text=AHASIYA%20D&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20in%20Progress&descAlignY=60&descSize=19" width="100%" />
 
-  <h2>Hey there! 👋 Welcome to my GitHub</h2>
+### 👋 Hi, I'm Ahasiya!
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;Python+%7C+Web+Development;Learning+Every+Day+%7C+Building+Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=B.Tech+IT+Student;Python+%7C+Web+Development;Building+Projects+Every+Day;Future+Software+Developer" />
 
-  <br/>
+<br/>
 
-  <img src="https://komarev.com/ghpvc/?username=ahasiyad7-ship-it&label=PROFILE+VIEWS&color=2F81F7&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-2F81F7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Currently%20Learning-Python-0D1117?style=for-the-badge&logo=python&logoColor=2F81F7" />
+<img src="https://komarev.com/ghpvc/?username=ahasiyad7-ship-it&label=PROFILE+VIEWS&color=2F81F7&style=for-the-badge" />
+<img src="https://img.shields.io/badge/OPEN%20TO-LEARNING%20%26%20OPPORTUNITIES-2F81F7?style=for-the-badge" />
 
 </div>
 
@@ -30,16 +19,16 @@ Itha vachitu kashtapadave venam pa! Naan ipo *100% open aagura, clean profession
 
 ## 👩‍💻 About Me
 
-<img align="right" width="170" src="https://github.com/ahasiyad7-ship-it.png" />
+<img align="right" width="160" src="https://github.com/ahasiyad7-ship-it.png" />
 
-- 🎓 **B.Tech Information Technology Student**
+Hello! I'm **Ahasiya D**, a B.Tech Information Technology student who loves turning ideas into real websites and apps.
+
+- 🎓 **B.Tech - Information Technology**
 - 🏫 Arunachala Hi-Tech Engineering College
-- 💻 Interested in **Full Stack Development**
-- 🐍 Learning **Python Programming**
-- 🌐 Exploring Frontend + Backend Development
-- 🤖 Interested in **Machine Learning**
-- 🚀 Building practical projects & improving daily
-- 🎯 Goal: To become a **Software Developer**
+- 💻 Passionate about **Full Stack Development**
+- 🐍 Strong interest in **Python & Machine Learning**
+- 🌱 Currently improving my **Problem Solving & JavaScript** skills
+- 🎯 **Dream:** To become a skilled Software Developer
 
 <br clear="right"/>
 
@@ -49,56 +38,68 @@ Itha vachitu kashtapadave venam pa! Naan ipo *100% open aagura, clean profession
 
 <div align="center">
 
-### Languages
+### Languages I Know
 <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
 
-### Tools
+### Tools I Use
 <img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,mysql&theme=dark" />
 
-**Currently Learning:** Python | JavaScript | Full Stack Development | Problem Solving
+</div>
+
+---
+
+## ✨ What I'm Doing Now
+
+- 🔭 Working on **Full Stack Web Projects**
+- 🌱 Learning **JavaScript + Python** deeply
+- 👯 Looking to collaborate on **Beginner-friendly Projects**
+- 💬 Ask me about **HTML, CSS, Python, Streamlit**
+- ⚡ Fun Fact: I learn best by **building real projects**
+
+---
+
+## 🚀 My Projects
+
+| # | Project | Built With | Live Demo |
+| :---: | :--- | :---: | :---: |
+| 1 | 🌐 **Event Website** <br/> Responsive event page | HTML, CSS | [View Live](https://ahasiyad7-ship-it.github.io/event-project/) |
+| 2 | 💻 **EMC Website** <br/> Practice web project | HTML, CSS | [View Live](https://ahasiyad7-ship-it.github.io/emc-website/) |
+| 3 | 🌸 **Perfumy Website** <br/> Product site with navigation | HTML, CSS | [View Live](https://ahasiyad7-ship-it.github.io/Perfumy-website/) |
+| 4 | 🐧 **Penguin Predictor** <br/> ML app to predict penguin species | Python, Streamlit, ML | [View Live](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) |
+
+> 📂 **See all my work here:** https://github.com/ahasiyad7-ship-it?tab=repositories
+
+---
+
+## 🔥 My Consistency
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=github-dark-blue&background=0D1117&border=30363D&stroke=2F81F7&ring=2F81F7&fire=58A6FF&currStreakLabel=2F81F7&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="75%" />
+
+*Consistency is my superpower. I code and learn every day.*
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description | Live Link |
-| :--- | :--- | :--- |
-| 🌐 **Event Website** | Responsive event website using HTML & CSS | [View Live](https://ahasiyad7-ship-it.github.io/event-project/) |
-| 💻 **EMC Website** | Website to practice web development skills | [View Live](https://ahasiyad7-ship-it.github.io/emc-website/) |
-| 🌸 **Perfumy Website** | Product website with interactive navigation | [View Live](https://ahasiyad7-ship-it.github.io/Perfumy-website/) |
-| 🐧 **Penguin Predictor** | ML App using Python & Streamlit to predict penguin species | [View Live](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) |
-
-> 📂 All Repos: https://github.com/ahasiyad7-ship-it?tab=repositories
-
----
-
-## 🔥 My Streak
+## 🤝 Let's Connect!
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=github-dark-blue&background=0D1117&border=30363D&stroke=2F81F7&ring=2F81F7&fire=58A6FF&currStreakLabel=2F81F7&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="80%" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
+I'm always happy to connect with fellow learners & developers!
 
 <a href="https://www.linkedin.com/in/ahasiya-d-436553383">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=2F81F7" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://www.instagram.com/siyaa_x_0">
-  <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=2F81F7" />
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 <a href="https://github.com/ahasiyad7-ship-it">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="mailto:ahasiyad7@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=2F81F7" />
+  <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -115,11 +116,3 @@ Itha vachitu kashtapadave venam pa! Naan ipo *100% open aagura, clean profession
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:0A2540,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>
-*Ithula naan enna panniten pa:*
-- Antha down-aana Stats-a full-a thookiten
-- Broken-a iruntha Snake-um, Graph-um thookiten
-- Work aagura *Streak* mattum vechuruken
-
-Ipo commit panni refresh pannu pa, oru broken image kooda varathu! Full clean-a irukum! 💙
-
-Pannitu screenshot anuppu pa!
