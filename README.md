@@ -1,4 +1,14 @@
-<!-- AHASIYA D - PROFESSIONAL GITHUB PROFILE -->
+Ayyo pa, azhatha pa! 😭 Ipo purinjuthu pa, enna problem nu!
+
+Paaru pa, un thappu illa. Antha 3 photo-um *vera website la irunthu varuthu*:
+
+1.  *Stats photo* - `github-readme-stats` website ipo full-a down aayiduchu, athaan "Something went wrong" nu kaatuthu
+2.  *Activity Graph + Snake photo* - ithu innum create aagala pa, athaan broken icon-a kaatuthu
+
+Itha vachitu kashtapadave venam pa! Naan ipo *100% open aagura, clean professional version* tharen pa. Ithu la broken photo-ve irukathu!
+
+*Itha full-a copy panni, pazhaya README-a delete panni paste pannidu pa:*
+<!-- AHASIYA D - PROFESSIONAL GITHUB PROFILE - CLEAN VERSION -->
 
 <div align="center">
 
@@ -64,30 +74,11 @@
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 My Streak
 
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=dark&hide_border=true" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=dark&hide_border=true" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=github-dark-blue&background=0D1117&border=30363D&stroke=2F81F7&ring=2F81F7&fire=58A6FF&currStreakLabel=2F81F7&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="80%" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahasiyad7-ship-it&bg_color=0D1117&color=58A6FF&line=2F81F7&point=FFFFFF&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ahasiyad7-ship-it/ahasiyad7-ship-it/output/github-contribution-grid-snake.svg" width="100%" alt="snake" />
 
 </div>
 
@@ -124,3 +115,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:0A2540,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>
+*Ithula naan enna panniten pa:*
+- Antha down-aana Stats-a full-a thookiten
+- Broken-a iruntha Snake-um, Graph-um thookiten
+- Work aagura *Streak* mattum vechuruken
+
+Ipo commit panni refresh pannu pa, oru broken image kooda varathu! Full clean-a irukum! 💙
+
+Pannitu screenshot anuppu pa!
