@@ -1,157 +1,111 @@
-
-<!-- =============== AHASIYA | GITHUB PROFILE =============== -->
+<!-- AHASIYA D - GITHUB PROFILE README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:302044,100:BB86FC&height=200&section=header&text=AHASIYA&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:702963,100:FF69B4&height=200&section=header&text=AHASIYA%20D&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Creator&descAlignY=60&descSize=18" width="100%" />
 
-# Hey there, I'm Ahasiya 👋
+  <h2>Hey there! 👋 Welcome to my GitHub</h2>
 
-### Aspiring Full Stack Developer | Coder | Learner
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;Python+%7C+Web+Development;Learning+Every+Day+%7C+Building+Projects" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;Python+%7C+JavaScript+Learner;Building+Creative+Web+Projects;Learning+Something+New+Every+Day" />
+  <br/>
 
-<img src="https://komarev.com/ghpvc/?username=ahasiyad7-ship-it&label=PROFILE+VIEWS&color=BB86FC&style=for-the-badge"/>
+  <img src="https://komarev.com/ghpvc/?username=ahasiyad7-ship-it&label=PROFILE+VIEWS&color=FF69B4&style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-FF69B4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Currently%20Learning-Python-0D1117?style=for-the-badge&logo=python&logoColor=FF69B4" />
 
 </div>
 
 ---
 
-## 🌙 About Me
+## 🌷 About Me
 
-- 🎓 B.Tech Information Technology Student
+<img align="right" width="170" src="https://github.com/ahasiyad7-ship-it.png" />
+
+- 🎓 **B.Tech Information Technology Student**
 - 🏫 Arunachala Hi-Tech Engineering College
-- 💻 Passionate about Full Stack Development
-- 🐍 Currently learning Python and JavaScript
-- 🌐 Exploring HTML, CSS and Web Development
-- 🚀 Building real-world projects
-- 🎯 Goal: Become a skilled Software Developer
-- 🌱 Learning something new every day
+- 💻 Interested in **Full Stack Development**
+- 🐍 Learning **Python Programming**
+- 🌐 Exploring Frontend + Backend Development
+- 🤖 Interested in **Machine Learning**
+- 🚀 Building practical projects & improving daily
+- 🎯 Goal: To become a **Software Developer**
 
-> "Dream big, start small, and keep building."
+<br clear="right"/>
 
 ---
 
-## 💻 Tech Stack & Tools
+## 💻 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark"/>
+### Languages
+<img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" />
+
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,streamlit,mysql&theme=dark" />
+
+**Currently Learning:** Python | JavaScript | Full Stack Development | Problem Solving
 
 </div>
-
-**Currently Exploring**
-
-- Python Programming
-- Frontend Development
-- JavaScript
-- Problem Solving
-- Machine Learning
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🐧 1. Penguin Predictor App
+| Project | Description | Live Link |
+| :--- | :--- | :--- |
+| 🌐 **Event Website** | Responsive event website using HTML & CSS | [View Live](https://ahasiyad7-ship-it.github.io/event-project/) |
+| 💻 **EMC Website** | Website to practice web development skills | [View Live](https://ahasiyad7-ship-it.github.io/emc-website/) |
+| 🌸 **Perfumy Website** | Product website with interactive navigation | [View Live](https://ahasiyad7-ship-it.github.io/Perfumy-website/) |
+| 🐧 **Penguin Predictor** | ML App using Python & Streamlit to predict penguin species | [View Live](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) |
 
-A Machine Learning application that predicts penguin species based on user-provided measurements.
-
-**Technologies:** Python | Machine Learning | Streamlit
-
-🔗 [Live Demo](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/)
-
----
-
-### 🌸 2. Perfumy Website
-
-A product showcase website with shopping navigation.
-
-**Technologies:** HTML | CSS
-
-🔗 [Live Demo](https://ahasiyad7-ship-it.github.io/Perfumy-website/)
+> 📂 All Repos: https://github.com/ahasiyad7-ship-it?tab=repositories
 
 ---
 
-### 🎉 3. Event Project
-
-A web project created using HTML and CSS.
-
-**Technologies:** HTML | CSS
-
-🔗 [Live Demo](https://ahasiyad7-ship-it.github.io/event-project/)
-
----
-
-### 💻 4. EMC Website
-
-A website built using HTML.
-
-**Technologies:** HTML
-
-🔗 [Live Demo](https://ahasiyad7-ship-it.github.io/emc-website/)
-
----
-
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=BB86FC&icon_color=BB86FC"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=FF69B4&icon_color=BB86FC&text_color=FFFFFF&border_color=702963&hide_border=false" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=FF69B4&text_color=FFFFFF&border_color=702963" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=BB86FC"/>
+<img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=tokyonight&background=0D1117&border=702963&stroke=FF69B4&ring=FF69B4&fire=BB86FC&currStreakLabel=FF69B4&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="80%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahasiyad7-ship-it&bg_color=0D1117&color=FF69B4&line=BB86FC&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
+## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=tokyonight&hide_border=true&background=0D1117" width="80%"/>
+<img src="https://raw.githubusercontent.com/ahasiyad7-ship-it/ahasiyad7-ship-it/output/github-contribution-grid-snake.svg" width="100%" alt="snake" />
+
+*Snake will appear after setup - don't worry!*
 
 </div>
 
 ---
 
-## 🌌 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahasiyad7-ship-it&bg_color=0D1117&color=BB86FC&line=BB86FC&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-## 🐍 My Contribution Journey
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ahasiyad7-ship-it/ahasiyad7-ship-it/output/github-contribution-grid-snake.svg" width="100%"/>
-
-</div>
-
----
-
-## 💌 Connect With Me
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ahasiya-d-436553383">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=BB86FC"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=FF69B4" />
 </a>
-
-<a href="https://www.instagram.com/siyaa_x_0/">
-<img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E1306C"/>
+<a href="https://www.instagram.com/siyaa_x_0">
+  <img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=FF69B4" />
 </a>
-
-<a href="mailto:ahasiyad7@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=BB86FC"/>
-</a>
-
 <a href="https://github.com/ahasiyad7-ship-it">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FF69B4" />
+</a>
+<a href="mailto:ahasiyad7@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=FF69B4" />
 </a>
 
 </div>
@@ -160,14 +114,11 @@ A website built using HTML.
 
 <div align="center">
 
-### ✨ Code. Create. Learn. Repeat.
+### ✨ "Code. Create. Learn. Repeat." 💗
+*Every expert was once a beginner.*
 
-**Every expert was once a beginner.**
+**Building my future, one project at a time. 🚀**
 
-*Made with 💜 by Ahasiya*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BB86FC,50:302044,100:0D1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:702963,100:0D1117&height=120&section=footer" width="100%" />
 
 </div>
-
-<!-- =============== END OF README =============== -->
