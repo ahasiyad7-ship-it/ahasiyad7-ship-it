@@ -68,12 +68,26 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=2F81F7&icon_color=58A6FF&text_color=FFFFFF&border_color=30363D&hide_border=false" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=github_dark&bg_color=0D1117&title_color=2F81F7&text_color=FFFFFF&border_color=30363D" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=dark&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=dark&hide_border=true" />
+
+<br/>
 
 <img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=github-dark-blue&background=0D1117&border=30363D&stroke=2F81F7&ring=2F81F7&fire=58A6FF&currStreakLabel=2F81F7&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="80%" />
 
+<br/>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahasiyad7-ship-it&bg_color=0D1117&color=58A6FF&line=2F81F7&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ahasiyad7-ship-it/ahasiyad7-ship-it/output/github-contribution-grid-snake.svg" width="100%" alt="snake" />
 
 </div>
 
