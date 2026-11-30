@@ -72,10 +72,6 @@
 
 ### 🐧 Penguin Predictor App
 
-<img src="https://img.shields.io/badge/Python-101820?style=flat-square&logo=python&logoColor=EF93C4"/>
-<img src="https://img.shields.io/badge/Machine_Learning-101820?style=flat-square&logo=scikitlearn&logoColor=F8BBD0"/>
-<img src="https://img.shields.io/badge/Streamlit-101820?style=flat-square&logo=streamlit&logoColor=FF69B4"/>
-
 Machine Learning application that predicts penguin species using input measurements.
 
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-FF69B4?style=for-the-badge&logo=streamlit&logoColor=white)](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/)
@@ -84,9 +80,6 @@ Machine Learning application that predicts penguin species using input measureme
 <br/>
 
 ### 🌸 Perfumy Website
-
-<img src="https://img.shields.io/badge/HTML-101820?style=flat-square&logo=html5&logoColor=EF93C4"/>
-<img src="https://img.shields.io/badge/CSS-101820?style=flat-square&logo=css3&logoColor=F8BBD0"/>
 
 Product showcase website with shopping navigation to Nykaa.
 
@@ -97,10 +90,6 @@ Product showcase website with shopping navigation to Nykaa.
 
 ### 🎉 Event Management Website
 
-<img src="https://img.shields.io/badge/HTML-101820?style=flat-square&logo=html5&logoColor=EF93C4"/>
-<img src="https://img.shields.io/badge/CSS-101820?style=flat-square&logo=css3&logoColor=F8BBD0"/>
-<img src="https://img.shields.io/badge/JavaScript-101820?style=flat-square&logo=javascript&logoColor=FF69B4"/>
-
 A frontend website developed for an event project.
 
 [![Live Demo](https://img.shields.io/badge/LIVE_DEMO-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ahasiyad7-ship-it.github.io/event-project/)
@@ -109,8 +98,6 @@ A frontend website developed for an event project.
 <br/>
 
 ### 💻 EMC Website
-
-<img src="https://img.shields.io/badge/HTML-101820?style=flat-square&logo=html5&logoColor=EF93C4"/>
 
 A website created to strengthen my frontend development skills.
 
@@ -140,35 +127,6 @@ A website created to strengthen my frontend development skills.
 <img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=dark&hide_border=true&background=101820&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" width="85%"/>
 
 </div>
-
----
-
-<h2 align="center">🌌 CONTRIBUTION ACTIVITY</h2>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahasiyad7-ship-it&bg_color=101820&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ahasiyad7-ship-it/ahasiyad7-ship-it/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
-<!--
-To enable the contribution snake:
-1. Create .github/workflows/snake.yml in your profile repository.
-2. Add the GitHub Action workflow from:
-   https://github.com/Platane/snk
-3. Enable GitHub Actions and run the workflow.
-4. Ensure the generated SVG is published to the output branch.
--->
 
 ---
 
@@ -217,5 +175,3 @@ Every expert was once a beginner.
 **Made with 💗 by Ahasiya D**
 
 </div>
-
-<!-- ================= END OF README ================= -->
