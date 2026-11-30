@@ -1,4 +1,3 @@
-```
 <!-- ================= AHASIYA D | GITHUB PROFILE ================= -->
 
 <div align="center">
@@ -220,4 +219,3 @@ Every expert was once a beginner.
 </div>
 
 <!-- ================= END OF README ================= -->
-```
