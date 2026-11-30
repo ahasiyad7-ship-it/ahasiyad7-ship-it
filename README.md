@@ -1,113 +1,157 @@
 
+<!-- =============== AHASIYA | GITHUB PROFILE =============== -->
+
 <div align="center">
 
-# AHASIYA D
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:302044,100:BB86FC&height=200&section=header&text=AHASIYA&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%"/>
 
-### B.Tech Information Technology Student
-**Aspiring Full Stack Developer**
+# Hey there, I'm Ahasiya 👋
 
-Passionate about building practical applications and continuously improving my software development skills.
+### Aspiring Full Stack Developer | Coder | Learner
 
-[LinkedIn](https://www.linkedin.com/in/ahasiya-d-436553383) &nbsp; | &nbsp;
-[GitHub](https://github.com/ahasiyad7-ship-it) &nbsp; | &nbsp;
-[Email](mailto:ahasiyad7@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=BB86FC&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;Python+%7C+JavaScript+Learner;Building+Creative+Web+Projects;Learning+Something+New+Every+Day" />
+
+<img src="https://komarev.com/ghpvc/?username=ahasiyad7-ship-it&label=PROFILE+VIEWS&color=BB86FC&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## About Me
-
-I am an Information Technology undergraduate with a strong interest in Full Stack Development and Machine Learning.
+## 🌙 About Me
 
 - 🎓 B.Tech Information Technology Student
-- 💻 Currently learning Full Stack Development
-- 🐍 Exploring Python and Machine Learning
-- 🚀 Interested in developing real-world applications
-- 📚 Continuously learning and improving my technical skills
+- 🏫 Arunachala Hi-Tech Engineering College
+- 💻 Passionate about Full Stack Development
+- 🐍 Currently learning Python and JavaScript
+- 🌐 Exploring HTML, CSS and Web Development
+- 🚀 Building real-world projects
+- 🎯 Goal: Become a skilled Software Developer
+- 🌱 Learning something new every day
 
-## Technical Skills
+> "Dream big, start small, and keep building."
+
+---
+
+## 💻 Tech Stack & Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode,streamlit&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,git,github,vscode&theme=dark"/>
 
 </div>
 
-**Programming Languages:** Python, JavaScript
+**Currently Exploring**
 
-**Frontend Development:** HTML5, CSS3
-
-**Database:** MySQL
-
-**Tools & Platforms:** Git, GitHub, VS Code, Streamlit
-
-## Featured Projects
-
-### 01. Event Management Website
-
-A responsive website developed as part of my frontend development practice.
-
-- **Technologies:** HTML, CSS, JavaScript
-
-[Live Demo](https://ahasiyad7-ship-it.github.io/event-project/) | [GitHub Repository](https://github.com/ahasiyad7-ship-it/event-project)
+- Python Programming
+- Frontend Development
+- JavaScript
+- Problem Solving
+- Machine Learning
 
 ---
 
-### 02. EMC Website
+## 🚀 Featured Projects
 
-A frontend website project created to strengthen my web development skills.
+### 🐧 1. Penguin Predictor App
 
-- **Technologies:** HTML, CSS
+A Machine Learning application that predicts penguin species based on user-provided measurements.
 
-[Live Demo](https://ahasiyad7-ship-it.github.io/emc-website/) | [GitHub Repository](https://github.com/ahasiyad7-ship-it/emc-website)
+**Technologies:** Python | Machine Learning | Streamlit
 
----
-
-### 03. Perfumy Website
-
-A product showcase website featuring product navigation to the Nykaa shopping platform.
-
-- **Technologies:** HTML, CSS, JavaScript
-
-[Live Demo](https://ahasiyad7-ship-it.github.io/Perfumy-website/) | [GitHub Repository](https://github.com/ahasiyad7-ship-it/Perfumy-website)
+🔗 [Live Demo](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/)
 
 ---
 
-### 04. Penguin Predictor App
+### 🌸 2. Perfumy Website
 
-A machine learning web application that predicts penguin species using physical measurements.
+A product showcase website with shopping navigation.
 
-- **Technologies:** Python, Machine Learning, Streamlit
+**Technologies:** HTML | CSS
 
-[Live Application](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) | [GitHub Repository](https://github.com/ahasiyad7-ship-it/penguin-predictor)
+🔗 [Live Demo](https://ahasiyad7-ship-it.github.io/Perfumy-website/)
 
 ---
 
-## GitHub Statistics
+### 🎉 3. Event Project
+
+A web project created using HTML and CSS.
+
+**Technologies:** HTML | CSS
+
+🔗 [Live Demo](https://ahasiyad7-ship-it.github.io/event-project/)
+
+---
+
+### 💻 4. EMC Website
+
+A website built using HTML.
+
+**Technologies:** HTML
+
+🔗 [Live Demo](https://ahasiyad7-ship-it.github.io/emc-website/)
+
+---
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=BB86FC&icon_color=BB86FC"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=tokyonight&bg_color=0D1117&hide_border=true&title_color=BB86FC"/>
 
 </div>
 
-## Connect With Me
+---
+
+## 🔥 Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=tokyonight&hide_border=true&background=0D1117" width="80%"/>
+
+</div>
+
+---
+
+## 🌌 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahasiyad7-ship-it&bg_color=0D1117&color=BB86FC&line=BB86FC&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🐍 My Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/ahasiyad7-ship-it/ahasiyad7-ship-it/output/github-contribution-grid-snake.svg" width="100%"/>
+
+</div>
+
+---
+
+## 💌 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ahasiya-d-436553383">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=BB86FC"/>
 </a>
 
 <a href="https://www.instagram.com/siyaa_x_0/">
-<img src="https://img.shields.io/badge/Instagram-Profile-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E1306C"/>
 </a>
 
 <a href="mailto:ahasiyad7@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=BB86FC"/>
+</a>
+
+<a href="https://github.com/ahasiyad7-ship-it">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 
 </div>
@@ -116,8 +160,14 @@ A machine learning web application that predicts penguin species using physical 
 
 <div align="center">
 
-**Learn. Build. Improve.**
+### ✨ Code. Create. Learn. Repeat.
 
-*Thank you for visiting my profile!*
+**Every expert was once a beginner.**
+
+*Made with 💜 by Ahasiya*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BB86FC,50:302044,100:0D1117&height=120&section=footer" width="100%"/>
 
 </div>
+
+<!-- =============== END OF README =============== -->
