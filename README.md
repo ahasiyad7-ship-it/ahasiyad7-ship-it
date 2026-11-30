@@ -1,37 +1,37 @@
 
-<!-- AHASIYA D | PERSONAL DEVELOPER PORTFOLIO -->
+<!-- AHASIYA D | DEVELOPER PORTFOLIO -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:702963&height=180&section=header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:090909,50:29152F,100:B65A9B&section=header" width="100%"/>
 
 </div>
 
-<table width="100%">
+<table>
 <tr>
 <td width="65%" valign="middle">
 
-# Hi, I'm Ahasiya D. 
+<h1>Hey, I'm Ahasiya<span> ✦</span></h1>
 
-### Aspiring Full Stack Developer
+<h3>ASPIRING FULL STACK DEVELOPER</h3>
 
 B.Tech Information Technology Student
 
-I enjoy turning ideas into practical digital experiences through code and creativity.
+I build digital experiences, explore new technologies, and turn ideas into reality through code.
 
-Currently exploring **Full Stack Development, Python and Machine Learning.**
+Currently focused on **Full Stack Development, Python & Machine Learning.**
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ahasiya-d-436553383">LinkedIn</a> &nbsp; · &nbsp;
-<a href="https://github.com/ahasiyad7-ship-it">GitHub</a> &nbsp; · &nbsp;
-<a href="mailto:ahasiyad7@gmail.com">Email</a>
+<a href="https://github.com/ahasiyad7-ship-it">GITHUB</a> &nbsp; ✦ &nbsp;
+<a href="https://www.linkedin.com/in/ahasiya-d-436553383">LINKEDIN</a> &nbsp; ✦ &nbsp;
+<a href="mailto:ahasiyad7@gmail.com">EMAIL</a>
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/ahasiyad7-ship-it.png" width="230" alt="Ahasiya"/>
+<img src="https://github.com/ahasiyad7-ship-it.png" width="210" alt="Ahasiya's GitHub profile photo"/>
 
 </td>
 </tr>
@@ -39,94 +39,100 @@ Currently exploring **Full Stack Development, Python and Machine Learning.**
 
 ---
 
-## About Me
-
-I'm an Information Technology undergraduate passionate about building useful applications and learning modern technologies.
-
-- Currently learning Full Stack Development
-- Exploring Python and Machine Learning
-- Building frontend and Python projects
-- Interested in problem-solving and software development
-
----
-
-## What I Work With
-
-**Languages**
-
-Python · JavaScript · HTML5 · CSS3
-
-**Tools & Technologies**
-
-Git · GitHub · VS Code · MySQL · Streamlit
-
----
-
-## Selected Projects
-
-**01 — Penguin Predictor App** 🐧
-
-Machine learning application for penguin species prediction.
-
-Python · Machine Learning · Streamlit
-
-[Live Application ↗](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) &nbsp; · &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/penguin-predictor)
-
----
-
-**02 — Perfumy Website** 🌸
-
-Product showcase website with navigation to the Nykaa shopping platform.
-
-HTML · CSS · JavaScript
-
-[Live Website ↗](https://ahasiyad7-ship-it.github.io/Perfumy-website/) &nbsp; · &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/Perfumy-website)
-
----
-
-**03 — Event Management Website** 🎉
-
-Responsive website developed as a frontend project.
-
-HTML · CSS · JavaScript
-
-[Live Website ↗](https://ahasiyad7-ship-it.github.io/event-project/) &nbsp; · &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/event-project)
-
----
-
-**04 — EMC Website** 💻
-
-A website created to strengthen my frontend development skills.
-
-HTML · CSS
-
-[Live Website ↗](https://ahasiyad7-ship-it.github.io/emc-website/) &nbsp; · &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/emc-website)
-
----
-
-## GitHub
+<h2 align="center">ABOUT ME</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=transparent&hide_border=true&title_color=DB8BC8&text_color=999999&icon_color=DB8BC8" width="85%" alt="GitHub Statistics"/>
+An enthusiastic IT student passionate about technology, creativity and continuous learning.
+
+**Building skills. Creating projects. Growing every day.**
+
+</div>
+
+<br/>
+
+<h2 align="center">TECH STACK</h2>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,html,css,js,mysql,git,github,vscode,streamlit&theme=dark" />
 
 </div>
 
 ---
 
-## Let's Connect
+<h2 align="center">FEATURED WORK</h2>
 
-<a href="https://www.linkedin.com/in/ahasiya-d-436553383">LinkedIn</a> &nbsp; · &nbsp;
-<a href="https://www.instagram.com/siyaa_x_0/">Instagram</a> &nbsp; · &nbsp;
-<a href="mailto:ahasiyad7@gmail.com">Email</a> &nbsp; · &nbsp;
-<a href="https://github.com/ahasiyad7-ship-it">GitHub</a>
+<h3>01. Penguin Predictor</h3>
 
-<br/>
+Machine Learning application that predicts penguin species using physical measurements.
+
+`Python` · `Machine Learning` · `Streamlit`
+
+[Live Demo ↗](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) &nbsp; | &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/penguin-predictor)
+
+---
+
+<h3>02. Perfumy</h3>
+
+A stylish product showcase website with links to the Nykaa shopping platform.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Live Demo ↗](https://ahasiyad7-ship-it.github.io/Perfumy-website/) &nbsp; | &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/Perfumy-website)
+
+---
+
+<h3>03. Event Management Website</h3>
+
+A frontend website project designed to present event-related information.
+
+`HTML` · `CSS` · `JavaScript`
+
+[Live Demo ↗](https://ahasiyad7-ship-it.github.io/event-project/) &nbsp; | &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/event-project)
+
+---
+
+<h3>04. EMC Website</h3>
+
+A website built to strengthen my frontend development skills.
+
+`HTML` · `CSS`
+
+[Live Demo ↗](https://ahasiyad7-ship-it.github.io/emc-website/) &nbsp; | &nbsp; [Source Code ↗](https://github.com/ahasiyad7-ship-it/emc-website)
+
+---
+
+<h2 align="center">GITHUB ACTIVITY</h2>
 
 <div align="center">
 
-### "Building my future, one project at a time."
+<img src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&hide_border=true&bg_color=00000000&title_color=D98BC8&text_color=BBBBBB&icon_color=D98BC8" width="75%" alt="GitHub stats"/>
 
-<sub>Designed with simplicity by Ahasiya D.</sub>
+</div>
+
+---
+
+<h2 align="center">LET'S CONNECT</h2>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ahasiya-d-436553383">LinkedIn</a> &nbsp; ✦ &nbsp;
+<a href="https://www.instagram.com/siyaa_x_0/">Instagram</a> &nbsp; ✦ &nbsp;
+<a href="mailto:ahasiyad7@gmail.com">Email</a>
+
+<br/><br/>
+
+**OPEN TO LEARNING · BUILDING · COLLABORATING**
+
+<br/>
+
+<sub>© 2026 AHASIYA D. Crafted with passion.</sub>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:B65A9B,50:29152F,100:090909&section=footer" width="100%"/>
 
 </div>
