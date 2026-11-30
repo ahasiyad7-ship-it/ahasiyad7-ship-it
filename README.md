@@ -6,7 +6,7 @@
 
 # Hey there, I'm Ahasiya 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;Python+%7C+JavaScript+Learner;Exploring+Machine+Learning;Building+Creative+Digital+Experiences;Learning+and+Growing+Every+Day"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+in+Progress;Python+%7C+JavaScript+Learner;Exploring+Machine+Learning;Building+Creative+Digital+Experiences;Learning+and+Growing+Every+Day"/>
 
 <br/>
 
