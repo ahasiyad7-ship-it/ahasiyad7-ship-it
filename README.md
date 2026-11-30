@@ -1,27 +1,27 @@
 
+<!-- PROFESSIONAL GITHUB PROFILE README -->
+
 <div align="center">
+
+<img src="https://github.com/ahasiyad7-ship-it.png" width="150" alt="Ahasiya Profile Photo" />
 
 # AHASIYA D
 
 ### Information Technology Student | Aspiring Full Stack Developer
 
-Interested in Full Stack Development, Python and Machine Learning.
+Building practical projects and continuously improving my technical skills.
 
-[LinkedIn](https://www.linkedin.com/in/ahasiya-d-436553383) · [GitHub](https://github.com/ahasiyad7-ship-it) · [Email](mailto:ahasiyad7@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,50:312E81,100:6D28D9&height=3" width="100%"/>
 
 </div>
 
----
-
 ## About Me
 
-I am an Information Technology undergraduate passionate about software development and building practical applications.
-
 - 🎓 B.Tech Information Technology Student
-- 💻 Currently learning Full Stack Development
-- 🐍 Exploring Python and Machine Learning
-- 🚀 Interested in real-world software projects
-- 📚 Focused on continuous learning and skill development
+- 💻 Interested in Full Stack Development and Machine Learning
+- 🌱 Currently learning Python and Full Stack Development
+- 🚀 Building projects to improve my development skills
+- 🎯 Focused on continuous learning and career growth
 
 ## Technical Skills
 
@@ -31,30 +31,24 @@ I am an Information Technology undergraduate passionate about software developme
 
 </div>
 
-| Category | Skills |
-|---|---|
-| Programming | Python, JavaScript |
-| Frontend | HTML5, CSS3 |
-| Database | MySQL |
-| Tools | Git, GitHub, VS Code |
-| Framework / Platform | Streamlit |
+## Featured Projects
 
-## Projects
-
-| # | Project | Description | Technologies | Links |
+| No. | Project | Description | Technologies | Links |
 |---|---|---|---|---|
-| 01 | Event Management Website | Responsive event website | HTML, CSS, JavaScript | [Live](https://ahasiyad7-ship-it.github.io/event-project/) · [Code](https://github.com/ahasiyad7-ship-it/event-project) |
-| 02 | EMC Website | Frontend development project | HTML, CSS | [Live](https://ahasiyad7-ship-it.github.io/emc-website/) · [Code](https://github.com/ahasiyad7-ship-it/emc-website) |
-| 03 | Perfumy Website | Product showcase website with Nykaa navigation | HTML, CSS, JavaScript | [Live](https://ahasiyad7-ship-it.github.io/Perfumy-website/) · [Code](https://github.com/ahasiyad7-ship-it/Perfumy-website) |
-| 04 | Penguin Predictor App | ML application for penguin species prediction | Python, ML, Streamlit | [Live](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) · [Code](https://github.com/ahasiyad7-ship-it/penguin-predictor) |
+| 01 | Event Management Website | Responsive event website | HTML, CSS, JavaScript | [Live Demo](https://ahasiyad7-ship-it.github.io/event-project/) · [GitHub](https://github.com/ahasiyad7-ship-it/event-project) |
+| 02 | EMC Website | Frontend development project | HTML, CSS | [Live Demo](https://ahasiyad7-ship-it.github.io/emc-website/) · [GitHub](https://github.com/ahasiyad7-ship-it/emc-website) |
+| 03 | Perfumy Website | Product showcase with Nykaa navigation | HTML, CSS, JavaScript | [Live Demo](https://ahasiyad7-ship-it.github.io/Perfumy-website/) · [GitHub](https://github.com/ahasiyad7-ship-it/Perfumy-website) |
+| 04 | Penguin Predictor App | Machine learning application to predict penguin species | Python, ML, Streamlit | [Live Demo](https://ahasiyad7-ship-it-penguin-predictor-app-atftwx.streamlit.app/) · [GitHub](https://github.com/ahasiyad7-ship-it/penguin-predictor) |
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=github_dark&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=github_dark&hide_border=true" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ahasiyad7-ship-it&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -74,12 +68,16 @@ I am an Information Technology undergraduate passionate about software developme
 <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<a href="https://github.com/ahasiyad7-ship-it">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
 </div>
 
 ---
 
 <div align="center">
 
-**Learn. Build. Improve.**
+**Learning, Building, and Growing Every Day.**
 
 </div>
