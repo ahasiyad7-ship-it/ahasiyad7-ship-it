@@ -29,16 +29,6 @@
 🎓 **B.Tech - Information Technology**
 <br>
 🏫 Arunachala Hi-Tech Engineering College
-<br>
-💻 Obsessed with **Web Development & Python**
-<br>
-🌱 Right now learning **JavaScript & Problem Solving**
-<br>
-🚀 Building **Mini Projects** to level up every day
-<br>
-💡 Love **Clean UI, Modern Design & New Ideas**
-<br>
-✨ Motto - **Code. Create. Learn. Repeat.**
 
 <br clear="both" />
 
