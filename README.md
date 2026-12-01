@@ -22,13 +22,15 @@
 
 <br>
 
-<img align="right" src="https://wsrv.nl/?url=github.com/ahasiyad7-ship-it.png&mask=circle&w=400&h=400&fit=cover" width="185" />
+<img align="right" src="https://wsrv.nl/?url=github.com/ahasiyad7-ship-it.png&mask=circle&w=300&h=300&fit=cover" width="130" />
 
 ## 💜 About Me
 
-🎓 **B.Tech - Information Technology**
+🎓 **B.Tech - IT**
 <br>
-🏫 Arunachala Hi-Tech Engineering College
+🏫 Arunachala Hi-Tech
+<br>
+Engineering College
 
 <br clear="both" />
 
@@ -74,6 +76,14 @@
 
 ---
 
+### 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=FFFFFF&title_color=8B5CF6&icon_color=8B5CF6" width="70%" />
+</p>
+
+---
+
 ### 💭 Favourite Quote
 
 <p align="center">
@@ -88,7 +98,7 @@
 
 *Thank you for visiting my profile ✨ - Ahasiya*
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahasiya-d-436553383)
+[[LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahasiya-d-436553383)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,20,2,0&height=110&section=footer" width="100%" />
 
