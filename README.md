@@ -22,15 +22,13 @@
 
 <br>
 
-<img align="right" src="https://wsrv.nl/?url=github.com/ahasiyad7-ship-it.png&mask=circle&w=300&h=300&fit=cover" width="130" />
+<img align="right" src="https://wsrv.nl/?url=github.com/ahasiyad7-ship-it.png&mask=circle&w=400&h=400&fit=cover" width="185" />
 
 ## 💜 About Me
 
-🎓 **B.Tech - IT**
+🎓 **B.Tech - Information Technology**
 <br>
-🏫 Arunachala Hi-Tech
-<br>
-Engineering College
+🏫 Arunachala Hi-Tech Engineering College
 
 <br clear="both" />
 
