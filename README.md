@@ -74,14 +74,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=FFFFFF&title_color=8B5CF6&icon_color=8B5CF6" width="70%" />
-</p>
-
----
-
 ### 💭 Favourite Quote
 
 <p align="center">
