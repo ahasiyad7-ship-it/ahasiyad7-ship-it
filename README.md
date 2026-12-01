@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,20&height=170&section=header&text=Ahasiya%20D&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20in%20Making&descAlignY=62&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,6,20&height=170&section=header&text=Ahasiya%20D&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=50" width="100%" />
 </div>
 
 <p align="center">
@@ -10,9 +10,7 @@
 
 <br>
 
-<table>
-<tr>
-<td width="68%" valign="top">
+<img align="right" src="photo.png" width="160" />
 
 ## 👋 Hello, I'm Ahasiya!
 
@@ -27,19 +25,7 @@
 <br>
 🚀 Always Learning, Always Building
 
-</td>
-<td width="32%" align="center" valign="top">
-
-<img src="https://github.com/ahasiyad7-ship-it.png" width="165" style="border-radius: 50%; border: 4px solid #0A66C2;" />
-
-### Ahasiya D
-`Full Stack Learner`
-
-</td>
-</tr>
-</table>
-
-<br>
+<br clear="both" />
 
 ---
 
@@ -59,11 +45,11 @@
 
 ### 🔥 Current Focus
 
-| | |
-|---|---|
-| 🌱 **Learning** | JavaScript, Python, Problem Solving |
-| 💻 **Building** | Mini Projects & Web Apps |
-| 🎯 **Goal** | Full Stack Developer |
+🌱 **Learning:** JavaScript, Python, Problem Solving
+<br>
+💻 **Building:** Mini Projects & Web Apps
+<br>
+🎯 **Goal:** Full Stack Developer
 
 ---
 
