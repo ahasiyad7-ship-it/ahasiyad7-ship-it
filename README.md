@@ -84,19 +84,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ahasiyad7-ship-it&show_icons=true&theme=tokyonight&hide_border=true&bg_color=FFFFFF&title_color=8B5CF6&icon_color=8B5CF6" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahasiyad7-ship-it&theme=tokyonight&hide_border=true&background=FFFFFF&ring=8B5CF6&fire=EC4899&currStreakLabel=8B5CF6" width="48%" />
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahasiyad7-ship-it&layout=donut&theme=tokyonight&hide_border=true&bg_color=FFFFFF&title_color=8B5CF6" width="45%" />
-</p>
-
----
-
 ### 💭 Favourite Quote
 
 <p align="center">
